@@ -1,0 +1,5 @@
+{
+  "name": "Sudoku Opaco Progresivo",
+  "description": "Un elegante juego de Sudoku con una estética de tonos opacos y mate. Desbloquea niveles de dificultad superiores (Fácil, Medio, Difícil, Experto) a medida que completas desafíos. Incluye asistencia inteligente impulsada por Gemini.",
+  "requestFramePermissions": []
+}
